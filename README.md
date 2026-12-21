@@ -75,6 +75,7 @@ jupyter notebook
 | `figures/` | Charts |
 | `models/` | Saved models (`.joblib`) |
 | `metrics/` | One `metrics.json` file per model and `results.csv` |
+| `Student_Achievement_Project_Report.pdf` | Project report |
 | `requirements.txt` | Library versions |
 
 The saved models expect data that has already been encoded, filled, (where needed) scaled and reduced to the 20 selected features as in `Models.ipynb`. `models/preprocessing.joblib` holds the fill values, the scaler and the feature list.
