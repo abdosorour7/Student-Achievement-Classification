@@ -29,7 +29,7 @@ It was chosen by the best cross-validation score, not by the test score.
 
 ## How to run
 
-Tested with Python 3.12.3. Keep the CSV files in the same folder as the notebooks.
+Tested with Python 3.13.7. Keep the CSV files in the same folder as the notebooks.
 
 ```bash
 pip install -r requirements.txt notebook
@@ -67,8 +67,8 @@ jupyter notebook
 
 | File or folder | Content |
 |---|---|
-| `1_Preprocessing.ipynb` | Cleaning, exploration, encoding |
-| `2_Models.ipynb` | Tuning, testing, saving |
+| `Preprocessing.ipynb` | Cleaning, exploration, encoding |
+| `Models.ipynb` | Tuning, testing, saving |
 | `train_prepared.csv`, `test_prepared.csv` | Output of notebook 1 |
 | `figures/` | Charts |
 | `models/` | Saved models (`.joblib`) |

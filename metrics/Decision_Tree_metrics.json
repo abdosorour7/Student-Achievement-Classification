@@ -1,33 +1,55 @@
 {
-  "CV macro F1": 0.7311064407500529,
-  "Train macro F1": 0.8420815490196317,
-  "Test accuracy": 0.7558022199798183,
-  "Test precision": 0.7540490198575419,
-  "Test recall": 0.7387851909639941,
-  "Test macro F1": 0.7450709028508129,
+  "CV macro F1": 0.7321503243237405,
+  "Train macro F1": 0.8409567481124425,
+  "Test accuracy": 0.7628657921291625,
+  "Test precision": 0.759925791994365,
+  "Test recall": 0.7477749637674052,
+  "Test macro F1": 0.7528985626975403,
   "hyperparameters": {
     "max_depth": 15,
     "min_samples_leaf": 10
   },
   "seed": 42,
+  "features": [
+    "Hours_Studied",
+    "Attendance",
+    "Previous_Scores",
+    "Tutoring_Sessions",
+    "Physical_Activity",
+    "Parental_Involvement",
+    "Access_to_Resources",
+    "Motivation_Level",
+    "Family_Income",
+    "Teacher_Quality",
+    "Peer_Influence",
+    "Parental_Education_Level",
+    "Distance_from_Home",
+    "Extracurricular_Activities",
+    "Internet_Access",
+    "School_Type",
+    "Learning_Disabilities",
+    "Commute_Bus",
+    "Commute_Car",
+    "Commute_Walk"
+  ],
   "train_rows": 5613,
   "test_rows": 991,
   "confusion_matrix": [
     [
-      156,
-      62,
+      157,
+      61,
       0
     ],
     [
-      67,
-      421,
+      66,
+      422,
       41
     ],
     [
       2,
-      70,
-      172
+      65,
+      177
     ]
   ],
-  "python_version": "3.12.3"
+  "python_version": "3.13.7"
 }
