@@ -1,0 +1,33 @@
+{
+  "CV macro F1": 0.9114539935202265,
+  "Train macro F1": 0.9699082595261088,
+  "Test accuracy": 0.9081735620585267,
+  "Test precision": 0.9229907792422555,
+  "Test recall": 0.8858465955576228,
+  "Test macro F1": 0.9021747347427302,
+  "hyperparameters": {
+    "max_depth": 2,
+    "learning_rate": 0.3
+  },
+  "seed": 42,
+  "train_rows": 5613,
+  "test_rows": 991,
+  "confusion_matrix": [
+    [
+      181,
+      37,
+      0
+    ],
+    [
+      8,
+      507,
+      14
+    ],
+    [
+      2,
+      30,
+      212
+    ]
+  ],
+  "python_version": "3.12.3"
+}
