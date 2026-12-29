@@ -18,6 +18,19 @@ It was chosen by the best cross-validation score, not by the test score.
 
 SVM scores slightly higher on the test file (0.970 vs 0.969 macro F1), but the choice is made on the CV score, where Logistic Regression is best.
 
+## Team
+
+Built by **The Outliers** as a university AI project:
+
+- Abdulrahman Sorour
+- Amr Bahaa
+- Yassin Amr
+- Basma Mostafa
+- Adam Ramy
+- Reda Ahmed
+
+GitHub contributors: [nejar-mahmoud](https://github.com/nejar-mahmoud), [Adarot450](https://github.com/Adarot450), [YassinAmr7](https://github.com/YassinAmr7), [abdosorour7](https://github.com/abdosorour7)
+
 ## Data
 
 | File | Rows | Use |
